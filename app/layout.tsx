@@ -1,14 +1,11 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
 import './globals.css'
 import { Providers } from '@/components/Providers'
 import { Toaster } from 'react-hot-toast'
 
-const inter = Inter({ subsets: ['latin'] })
-
 export const metadata: Metadata = {
-  title: 'Portfolio - Your Name',
-  description: 'Personal portfolio website showcasing projects and experience',
+  title: 'Başar Örsel · Personal Operating System',
+  description: 'The public brand layer for Başar Örsel: athlete data, technical work, mathematics, writing, languages, and private operating-system architecture.',
 }
 
 export default function RootLayout({
@@ -18,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body>
         <Providers>
           {children}
           <Toaster position="top-right" />
