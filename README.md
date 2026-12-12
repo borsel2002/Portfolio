@@ -194,13 +194,6 @@ The application uses Prisma ORM with SQLite by default. To use a different datab
 - Regularly update dependencies
 - Use environment variables for sensitive data
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
@@ -224,3 +217,9 @@ For support and questions:
 ---
 
 Built with ❤️ using Next.js, TypeScript, and modern web technologies.
+
+## Contributing
+
+- Open an issue before starting work.
+- Keep pull requests small.
+- Run `npm run lint` before pushing.
